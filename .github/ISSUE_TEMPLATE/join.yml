@@ -1,0 +1,23 @@
+name: Compute with us
+description: Take a piece of the scene
+title: "I want to compute: "
+labels: [join]
+body:
+  - type: dropdown
+    id: piece
+    attributes:
+      label: Which piece?
+      options: [A simulation, A rock or a ground, A shot of the film, A test on my machine, You choose]
+    validations: { required: true }
+  - type: textarea
+    id: means
+    attributes:
+      label: What do you have?
+      description: Your assistant and its plan, your graphics card, your processor. No account name, no key.
+      placeholder: "Claude Max, RTX 4080, about 6 hours a night"
+    validations: { required: true }
+  - type: input
+    id: credit
+    attributes:
+      label: Name for the credits
+      description: Leave empty to stay out of them.
